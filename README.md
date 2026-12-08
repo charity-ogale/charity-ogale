@@ -33,8 +33,6 @@ I'm passionate about identifying security weaknesses, understanding risks and do
 
 ## Featured Projects
 
-## Featured Projects
-
 ### 1. [Wazuh Security Monitoring](https://github.com/charity-ogale/cybersecurity-grc-data-portfolio/tree/main/01-wazuh-security-monitoring)
 
 Deployed and configured Wazuh in a lab environment, connected a Windows endpoint and explored security alerts, vulnerability detection, File Integrity Monitoring and Security Configuration Assessment.
